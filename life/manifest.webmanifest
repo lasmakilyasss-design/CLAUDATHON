@@ -1,14 +1,14 @@
 {
   "id": "./",
-  "name": "LIFE",
-  "short_name": "LIFE",
+  "name": "Get Rich or Die Trying",
+  "short_name": "Get Rich",
   "description": "Une vie entière, de seize ans à la transmission : études, travail, argent, famille.",
   "lang": "fr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#0b1f1c",
+  "background_color": "#1c0f4d",
   "theme_color": "#0b1f1c",
   "categories": ["games", "simulation"],
   "icons": [

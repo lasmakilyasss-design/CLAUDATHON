@@ -1,7 +1,7 @@
 /* Travailleur hors ligne. Au build, le nom du cache et la liste des fichiers sont écrits par vite.config.ts.
    Tout le jeu est mis en réserve à la première visite ; ensuite il s'ouvre sans réseau.
    Les cours de bourse en ligne viennent d'autres domaines : ils ne passent jamais par ce cache. */
-const CACHE = "life-9beb452b7619", FILES = ["./","assets/gabarito-latin-wght-normal-CvFBG7FT.woff2","assets/hanken-grotesk-latin-wght-normal-BBq6WAQ2.woff2","assets/index-C5APUqqR.js","assets/style-1EZsHZMz.css","icon-180.png","icon-192.png","icon-512.png","icon-maskable.png","icon.svg","index.html","manifest.webmanifest"];
+const CACHE = "life-582f840de088", FILES = ["./","assets/gabarito-latin-wght-normal-CvFBG7FT.woff2","assets/hanken-grotesk-latin-wght-normal-BBq6WAQ2.woff2","assets/index-B0xyu8t4.js","assets/mr-dafoe-latin-400-normal-Br1bcRWa.woff2","assets/righteous-latin-400-normal-DLymebP-.woff2","assets/style-BajU-JgG.css","icon-180.png","icon-192.png","icon-512.png","icon-maskable.png","icon.svg","index.html","manifest.webmanifest"];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(async c => {
   await c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })));
   /* l'hébergeur peut servir un instant l'ancienne page avec les nouveaux fichiers : on garde alors l'ancienne réserve et on réessaiera */
